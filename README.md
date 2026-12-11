@@ -28,7 +28,7 @@ status: 💦 Under the rain
 current_focus:
   - Enterprise Architecture
   - Information Systems Transformation
-  - Maintaining Homelable (4.9k ⭐)
+  - Maintaining Homelable (6k ⭐)
   - Breaking and fixing my homelab
   - Automating everything I can at home
 fun_fact: "If it has an IP, I'll monitor it."
@@ -42,7 +42,7 @@ fun_fact: "If it has an IP, I'll monitor it."
 
 | Service | Status | Uptime | Notes |
 |---|:---:|:---:|---|
-| 🧩 **Homelable** | 🟢 `UP` | `99.9%` | 4.9k ⭐- the star of the show |
+| 🧩 **Homelable** | 🟢 `UP` | `99.9%` | 6k ⭐- the star of the show |
 | 🚗 **Renault R5 HACS** | 🟢 `UP` | `99.9%` | Because I love this car |
 | 🏠 **Home Assistant** | 🟢 `UP` | `24/7` | Runs the whole house |
 | 📦 **Proxmox cluster** | 🟢 `UP` | `~forever` | 4 nodes, lots of VMs |
@@ -142,10 +142,7 @@ Home Assistant Lovelace card for the electric Renault 5 (battery, range, charge 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Pouzor&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7F77DD&icon_color=1D9E75&text_color=C9D1D9&count_private=true&include_all_commits=true"/>
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Pouzor&theme=tokyonight&hide_border=true&background=0D1117&stroke=7F77DD&ring=1D9E75&fire=EF9F27&currStreakLabel=C9D1D9"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pouzor&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7F77DD&text_color=C9D1D9&langs_count=8"/>
+[![Pouzor](https://gh-stats.com/api/Pouzor)](https://gh-stats.com)
 
 </div>
 
